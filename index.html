@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kal Apps</title>
+<meta name="description" content="Kal Apps – jeux et applications mobiles pour Android. Mobile games and apps for Android.">
+<style>
+:root{--bg:#f6f4f0;--card:#fff;--ink:#1d1b26;--mut:#5d5a68;--line:#e3dfd8;--acc:#3d5afe}
+@media (prefers-color-scheme:dark){:root{--bg:#15141b;--card:#1f1d27;--ink:#f1eff6;--mut:#aaa6b6;--line:#33303d;--acc:#8c9eff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo b{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--acc);color:#fff;font-size:20px}
+.logo span{font-size:24px;font-weight:700}
+nav button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+nav button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+h1{font-size:28px;line-height:1.25;margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 28px}
+h2{font-size:19px;margin:32px 0 12px}
+.app{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.app img{width:64px;height:64px;border-radius:14px;flex:none}
+.app h3{margin:0 0 4px;font-size:17px}
+.app p{margin:0 0 6px;color:var(--mut);font-size:15px}
+.app a,.box a{color:var(--acc)}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;background:var(--line);color:var(--ink)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-size:15px}
+.box p{margin:0 0 6px}
+footer{margin-top:36px;color:var(--mut);font-size:13px;text-align:center}
+[data-l]{display:none}
+html[lang="fr"] [data-l="fr"],html[lang="en"] [data-l="en"]{display:revert}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo"><b>K</b><span>Kal Apps</span></div>
+  <nav aria-label="Langue / Language"><button data-set="fr">FR</button> <button data-set="en">EN</button></nav>
+</header>
+
+<h1><span data-l="fr">Jeux et applications pour Android</span><span data-l="en">Games and apps for Android</span></h1>
+<p class="lead"><span data-l="fr">Kal Apps est un éditeur indépendant français de jeux et d’applications mobiles, sans publicité ni pistage.</span><span data-l="en">Kal Apps is an independent French publisher of mobile games and apps, with no ads and no tracking.</span></p>
+
+<h2><span data-l="fr">Nos applications</span><span data-l="en">Our apps</span></h2>
+<div class="app">
+  <img src="heli-icon-192.png" alt="">
+  <div>
+    <h3>Heli Adventure</h3>
+    <p data-l="fr">Jeu d’hélicoptère à une main : quatre mondes (Adventure, Rescue, Race, Cargo), plus de 90 niveaux, 12 langues, jouable hors ligne.</p>
+    <p data-l="en">One-handed helicopter game: four worlds (Adventure, Rescue, Race, Cargo), over 90 levels, 12 languages, playable offline.</p>
+    <p><span class="tag"><span data-l="fr">Bientôt sur Google Play</span><span data-l="en">Coming soon to Google Play</span></span> · <a href="heli-privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span></a></p>
+  </div>
+</div>
+<div class="app">
+  <img src="kaltrack-icon-192.png" alt="">
+  <div>
+    <h3>Kal-Track</h3>
+    <p data-l="fr">Journal alimentaire : repas, calories, eau et poids, avec analyse des repas en photo.</p>
+    <p data-l="en">Food diary: meals, calories, water and weight, with photo meal analysis.</p>
+    <p><a href="kaltrack-privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span></a></p>
+  </div>
+</div>
+<div class="app">
+  <img src="heli-icon-192.png" alt="">
+  <div>
+    <h3>Heli World Expo</h3>
+    <p data-l="fr">Un nouveau jeu d’hélicoptère, en préparation.</p>
+    <p data-l="en">A new helicopter game, in development.</p>
+    <p><span class="tag"><span data-l="fr">En préparation</span><span data-l="en">In development</span></span></p>
+  </div>
+</div>
+
+<h2>Contact</h2>
+<div class="box">
+  <p><a href="mailto:kalapps.contact@gmail.com">kalapps.contact@gmail.com</a></p>
+</div>
+
+<h2><span data-l="fr">Mentions légales</span><span data-l="en">Legal notice</span></h2>
+<div class="box">
+  <p><b data-l="fr">Éditeur :</b><b data-l="en">Publisher:</b> Kal Apps – Julien Labarthe, <span data-l="fr">entrepreneur individuel</span><span data-l="en">sole proprietor</span></p>
+  <p>SIREN 897 821 864</p>
+  <p><span data-l="fr">Adresse :</span><span data-l="en">Address:</span> 2186 route de Saint-Jacques, Villa 8, 06810 Auribeau-sur-Siagne, France</p>
+  <p>E-mail : <a href="mailto:kalapps.contact@gmail.com">kalapps.contact@gmail.com</a></p>
+  <p><span data-l="fr">Hébergeur :</span><span data-l="en">Host:</span> GitHub Pages – GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, <span data-l="fr">États-Unis</span><span data-l="en">USA</span></p>
+  <p data-l="fr">Ce site ne dépose aucun cookie et ne collecte aucune donnée.</p>
+  <p data-l="en">This site sets no cookies and collects no data.</p>
+</div>
+
+<footer>© 2026 Kal Apps</footer>
+</main>
+<script>
+(function(){
+  var h=document.documentElement,b=document.querySelectorAll('[data-set]');
+  function set(l){h.lang=l;b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.set===l)});}
+  var l=(navigator.languages||[navigator.language||'en'])[0]||'en';
+  set(/^fr/i.test(l)?'fr':'en');
+  b.forEach(function(x){x.onclick=function(){set(x.dataset.set)}});
+})();
+</script>
+</body>
+</html>
