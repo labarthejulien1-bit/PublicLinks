@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soly Adventure · Confidentialité</title>
+<link rel="icon" href="soly-icon-192.png">
+<style>
+:root{--bg:#121a3a;--fg:#f4f1e6;--muted:#b8bcd6;--card:#1c2550;--accent:#ffe2a0}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;align-items:center;gap:12px;margin-top:4px}
+header img{width:52px;height:52px;border-radius:12px}
+header b{font-size:20px;letter-spacing:.08em}
+h1{font-size:26px;margin:16px 0 4px}h2{font-size:18px;margin:24px 0 6px;color:var(--accent)}
+p,li{color:var(--muted)}p strong{color:var(--fg)}a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+nav button{min-height:46px;min-width:56px;border:1px solid rgba(255,255,255,.2);background:var(--card);color:var(--fg);border-radius:12px;font:600 15px system-ui,sans-serif;cursor:pointer}
+nav button.on{background:var(--accent);color:#121a3a;border-color:var(--accent)}
+section{display:none}section.on{display:block}
+small{color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header><img src="soly-icon-192.png" alt=""><b>Soly Adventure</b></header>
+<nav id="langs"></nav>
+
+<section lang="fr">
+<h1>Politique de confidentialité</h1><small>Soly Adventure · mise à jour le 10 décembre 2026</small>
+<h2>En résumé</h2><p><strong>Soly Adventure ne collecte, ne transmet et ne partage aucune donnée personnelle.</strong></p>
+<h2>Données sur l'appareil</h2><p>Votre progression (histoires vues, niveaux terminés, médailles) et vos réglages (son, indices, code ami) sont enregistrés uniquement dans la mémoire de votre téléphone. Ils ne sont jamais envoyés ailleurs et disparaissent si vous désinstallez le jeu, effacez ses données ou utilisez le bouton «&nbsp;Effacer&nbsp;» des réglages.</p>
+<h2>Réseau, publicité et suivi</h2><p>Le jeu fonctionne entièrement hors ligne. Il ne contient aucune publicité, aucun achat intégré, aucun outil de mesure d'audience, aucun traceur et aucun compte utilisateur. Il ne demande l'accès ni à vos contacts, ni à vos photos, ni à votre position, ni à votre micro ou à votre appareil photo.</p>
+<h2>Enfants</h2><p>Aucune donnée n'étant collectée, aucune donnée d'enfant ne l'est non plus.</p>
+<h2>Changements</h2><p>Si cette politique change, la nouvelle version sera publiée sur cette page, avec sa date de mise à jour.</p>
+<h2>Éditeur et contact</h2><p>Soly Adventure est édité par Kal Apps (Julien Labarthe, entrepreneur individuel, France). Pour toute question sur vos données : <a href="mailto:kalapps.contact@gmail.com">kalapps.contact@gmail.com</a>. Voir aussi les <a href="soly-terms.html?lang=fr">conditions d'utilisation</a>.</p>
+</section>
+
+<section lang="en">
+<h1>Privacy policy</h1><small>Soly Adventure · updated 10 December 2026</small>
+<h2>In short</h2><p><strong>Soly Adventure does not collect, send or share any personal data.</strong></p>
+<h2>Data on your device</h2><p>Your progress (stories watched, completed levels, medals) and your settings (sound, hints, friend code) are stored only in your phone's memory. They are never sent anywhere and are deleted if you uninstall the game, clear its data or use the “Effacer” (Clear) button in the settings.</p>
+<h2>Network, ads and tracking</h2><p>The game works entirely offline. It has no ads, no in-app purchases, no analytics, no trackers and no user account. It does not ask for access to your contacts, photos, location, microphone or camera.</p>
+<h2>Children</h2><p>Since no data is collected, no data from children is collected either.</p>
+<h2>Changes</h2><p>If this policy changes, the new version will be published on this page with its update date.</p>
+<h2>Publisher and contact</h2><p>Soly Adventure is published by Kal Apps (Julien Labarthe, sole proprietor, France). For any question about your data: <a href="mailto:kalapps.contact@gmail.com">kalapps.contact@gmail.com</a>. See also the <a href="soly-terms.html?lang=en">terms of use</a>.</p>
+</section>
+
+</main>
+<script>
+const L = { fr: 'Français', en: 'English' };
+const nav = document.getElementById('langs');
+function show(k) {
+  document.querySelectorAll('section').forEach((s) => s.classList.toggle('on', s.lang === k));
+  nav.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b.dataset.l === k));
+  document.documentElement.lang = k;
+}
+for (const k in L) { const b = document.createElement('button'); b.textContent = L[k]; b.dataset.l = k; b.onclick = () => show(k); nav.appendChild(b); }
+const q = new URLSearchParams(location.search).get('lang');
+function pick() { for (const l of navigator.languages || [navigator.language || 'fr']) { const k = String(l).slice(0, 2).toLowerCase(); if (L[k]) return k; } return 'fr'; }
+show(L[q] ? q : pick());
+</script>
+</body>
+</html>
